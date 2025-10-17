@@ -1,0 +1,82 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-color: rgba(32, 33, 36, 1);
+}
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 179px;
+    margin-bottom: 30px;
+    
+   
+}
+
+   
+
+#search-suggestions{
+    color: aliceblue;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: larger;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-variant: small-caps;
+    font-stretch: condensed;
+    font-kerning: normal;
+}
+.text:hover{
+    cursor: pointer;
+    transform:scale(1.2);
+    transition: transform 0.5s ease-in,text-shadow 0.1s ease;
+    transition-delay: 0.1;
+}
+.search-container{
+    
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    
+}
+.search-container input{
+    border: 1px solid white;
+    background-color: transparent;
+    padding-left: 100px;
+    color: aliceblue;
+    font-size: larger;
+}
+:hover.search-container input{
+    background-color: rgba(48, 49, 52, 1);
+}
+input{
+    color: rgba(95, 99, 104, 1);
+    height: 70px;
+    width: 825px;
+    border-radius: 40px;
+}
+.fa-magnifying-glass{
+    color: grey;
+    position:absolute;
+    font-size: 28px;
+    margin-right: 780px;
+    padding:30px;
+
+    
+}
+.shapes{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    
+    
+}
+
+
